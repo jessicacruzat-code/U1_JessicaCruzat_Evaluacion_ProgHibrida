@@ -1,0 +1,33 @@
+<ion-list lines="none">
+  <ion-item>
+    <h2>Figuera Geométrica</h2>
+  </ion-item>
+  <ion-card>
+  <ion-card-header>
+    <ion-card-title>Triángulo</ion-card-title>
+    <ion-card-subtitle>Perímetro</ion-card-subtitle>
+  </ion-card-header>
+  <ion-card-content>
+    El perímetro de un triangulo es la suma de las longitudes de sus tres lados. En otras palabras, es la medida total del contorno o borde del triangulo. 
+  </ion-card-content>
+  <ion-img src="assets/icon/perimetroTriangulo.png" alt="Triángulo" class="figura-img"></ion-img>
+  <ion-card-content>
+    p = a + b + c
+  </ion-card-content>
+</ion-card>
+  <ion-item>
+    <ion-input [(ngModel)] = "ladoAStr" type = "number" label="Lado A" label-placement="floating" fill="solid" placeholder="Ingrese un numero"></ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-input [(ngModel)] = "ladoBStr" type = "number" label="Lado C" label-placement="floating" fill="solid" placeholder="Ingrese un numero"></ion-input>
+  </ion-item>
+    <ion-item>
+    <ion-input [(ngModel)] = "ladoCStr" type = "number" label="Lado B" label-placement="floating" fill="solid" placeholder="Ingrese un numero"></ion-input>
+  </ion-item>  
+  <ion-item>
+    <ion-button (click) = "calcularPerimetro()">Calcular Perimetro</ion-button>
+  </ion-item>
+  <ion-item>
+    {{resultadoStr}}
+  </ion-item>
+</ion-list>

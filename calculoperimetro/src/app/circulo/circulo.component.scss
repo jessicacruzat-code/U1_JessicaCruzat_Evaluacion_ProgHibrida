@@ -1,0 +1,21 @@
+.contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px; /* separación entre texto e imagen */
+  flex-wrap: wrap;
+}
+
+.contenedor p {
+  color: #e53935; /* rojo elegante */
+  font-weight: 500;
+  margin: 2px 0;
+}
+
+.figura-img {
+  width: 100%;
+  max-width: 120px;
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
